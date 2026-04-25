@@ -1,0 +1,24 @@
+# MediaPipe 模型（30MB，从官方下载）
+pose_landmarker.task
+pose_landmarker_heavy.task
+*.task
+
+# 肌群图片（运行 fetch_muscles.py 自动下载）
+knowledge/muscles/*.png
+knowledge/muscles/*.jpg
+knowledge/muscles/*.gif
+
+# 个人评估数据
+users/
+output/
+photos/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
